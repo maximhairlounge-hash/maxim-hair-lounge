@@ -1,4 +1,5 @@
-# Maxim Hair Replacement Lounge: landing page
+# Maxim Hair Replacement Lounge
 
-One-page mobile-first static site for the Google Search ad. Call: +91 98335 51204.
-Images are SVG-wrapped (base64) so the site is plain text files.
+The live landing page is published from https://github.com/maximhairlounge-hash/maximhairlounge-hash.github.io at https://maximhairlounge-hash.github.io/
+
+This repo is a spare copy of the same site files.
